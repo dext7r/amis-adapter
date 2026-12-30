@@ -96,9 +96,7 @@ export default {
       :value="schema"
       :plugins="plugins"
       :show-custom-renderers-panel="showCustomRenderersPanel"
-      @on-change="onChange"
-      @on-preview="onPreview"
-      @on-save="onSave"
+      :passed-props="{ onChange, onPreview, onSave }"
     />
   </div>
 </template>
